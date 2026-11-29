@@ -1,17 +1,21 @@
 {
   "app": "com.blutrixx.smsmessengerapp",
-  "versionCode": 71,
-  "versionName": "0.3.8",
+  "versionCode": 73,
+  "versionName": "0.3.9",
   "minimumCode": 1,
-  "apk": "https://github.com/joelnjoshkibona/sms-messenger-download/releases/download/v0.3.8/sms-messenger-0.3.8.apk",
-  "sha256": "dbe188f205abaac88554b3422773874ff0af1259d5429d4efb400676fc4a2bea",
-  "size": 36202604,
-  "date": "2026-11-28",
-  "notes": "Going back from a conversation keeps your place in the list",
+  "apk": "https://github.com/joelnjoshkibona/sms-messenger-download/releases/download/v0.3.9/sms-messenger-0.3.9.apk",
+  "sha256": "f31a8fbf86984e48893501432e50e55840399bec7c8a1dd2131f8226c20dbaad",
+  "size": 36210108,
+  "date": "2026-11-29",
+  "notes": "Moving texts to the vault removes them from the phone's SMS store",
   "changes": [
     {
       "type": "FIXED",
-      "text": "Going back from a conversation now returns to the same place in the list, not the top"
+      "text": "A text moved to the vault now leaves every copy of it in the phone's SMS store"
+    },
+    {
+      "type": "IMPROVED",
+      "text": "Moving texts to the vault asks for SMS Messenger to be the default SMS app first, instead of leaving a copy behind"
     }
   ]
 }
