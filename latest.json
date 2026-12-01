@@ -1,21 +1,17 @@
 {
   "app": "com.blutrixx.smsmessengerapp",
-  "versionCode": 73,
-  "versionName": "0.3.9",
+  "versionCode": 75,
+  "versionName": "0.3.10",
   "minimumCode": 1,
-  "apk": "https://github.com/joelnjoshkibona/sms-messenger-download/releases/download/v0.3.9/sms-messenger-0.3.9.apk",
-  "sha256": "f31a8fbf86984e48893501432e50e55840399bec7c8a1dd2131f8226c20dbaad",
-  "size": 36210108,
-  "date": "2026-11-29",
-  "notes": "Moving texts to the vault removes them from the phone's SMS store",
+  "apk": "https://github.com/joelnjoshkibona/sms-messenger-download/releases/download/v0.3.10/sms-messenger-0.3.10.apk",
+  "sha256": "549a0025310cf1f173a911261bc962f7e02cfec261fcf573f864ee363270ab3b",
+  "size": 36211712,
+  "date": "2026-12-01",
+  "notes": "Swiping a notification away marks the conversation read",
   "changes": [
     {
-      "type": "FIXED",
-      "text": "A text moved to the vault now leaves every copy of it in the phone's SMS store"
-    },
-    {
-      "type": "IMPROVED",
-      "text": "Moving texts to the vault asks for SMS Messenger to be the default SMS app first, instead of leaving a copy behind"
+      "type": "NEW",
+      "text": "Swiping a text's notification away marks the conversation read (Settings \u203a Swipe away marks read)"
     }
   ]
 }
