@@ -1,17 +1,17 @@
 {
   "app": "com.blutrixx.smsmessengerapp",
-  "versionCode": 75,
-  "versionName": "0.3.10",
+  "versionCode": 77,
+  "versionName": "0.3.11",
   "minimumCode": 1,
-  "apk": "https://github.com/joelnjoshkibona/sms-messenger-download/releases/download/v0.3.10/sms-messenger-0.3.10.apk",
-  "sha256": "549a0025310cf1f173a911261bc962f7e02cfec261fcf573f864ee363270ab3b",
-  "size": 36211712,
-  "date": "2026-12-01",
-  "notes": "Swiping a notification away marks the conversation read",
+  "apk": "https://github.com/joelnjoshkibona/sms-messenger-download/releases/download/v0.3.11/sms-messenger-0.3.11.apk",
+  "sha256": "2be972ace6f8f8235220620d716dd238a7b332d64187d80f3e94813cab159c87",
+  "size": 36211920,
+  "date": "2026-12-03",
+  "notes": "A conversation's header shows just the name, or the number if it isn't saved",
   "changes": [
     {
-      "type": "NEW",
-      "text": "Swiping a text's notification away marks the conversation read (Settings \u203a Swipe away marks read)"
+      "type": "IMPROVED",
+      "text": "A conversation's header shows just the name, or the number if it isn't saved. Tap it to open the contact"
     }
   ]
 }
