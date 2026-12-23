@@ -1,17 +1,41 @@
 {
   "app": "com.blutrixx.smsmessengerapp",
-  "versionCode": 77,
-  "versionName": "0.3.11",
+  "versionCode": 87,
+  "versionName": "0.3.12",
   "minimumCode": 1,
-  "apk": "https://github.com/joelnjoshkibona/sms-messenger-download/releases/download/v0.3.11/sms-messenger-0.3.11.apk",
-  "sha256": "2be972ace6f8f8235220620d716dd238a7b332d64187d80f3e94813cab159c87",
-  "size": 36211920,
-  "date": "2026-12-03",
-  "notes": "A conversation's header shows just the name, or the number if it isn't saved",
+  "apk": "https://github.com/joelnjoshkibona/sms-messenger-download/releases/download/v0.3.12/sms-messenger-0.3.12.apk",
+  "sha256": "374be6a9d1d4d42a3fc8dd1a5db45133d7d57cc6cf629eb36fdd2b04ca7c2647",
+  "size": 36236224,
+  "date": "2026-12-23",
+  "notes": "Inbox clean-up, send a contact, and new looks for conversations",
   "changes": [
     {
+      "type": "NEW",
+      "text": "Select several conversations (long press) to archive, delete, mark read or pin them together, and Mark all as read in the Inbox menu"
+    },
+    {
+      "type": "NEW",
+      "text": "Choose what swiping a conversation right or left does (Settings)"
+    },
+    {
+      "type": "NEW",
+      "text": "Send a contact as a text from the contact button in the text box"
+    },
+    {
+      "type": "NEW",
+      "text": "Text size (or pinch the texts) and bubble style: Rounded, Square or Flat"
+    },
+    {
+      "type": "NEW",
+      "text": "Themes: the app colour, a colour from your wallpaper, pure black in dark mode, and a colour per conversation"
+    },
+    {
+      "type": "NEW",
+      "text": "Wallpapers behind the texts: a picture from your phone, a colour or a gradient, for all conversations or one"
+    },
+    {
       "type": "IMPROVED",
-      "text": "A conversation's header shows just the name, or the number if it isn't saved. Tap it to open the contact"
+      "text": "Undo send: choose how long a text waits (off, 5, 10, 20 or 30 seconds)"
     }
   ]
 }
