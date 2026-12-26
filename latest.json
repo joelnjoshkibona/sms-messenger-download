@@ -1,17 +1,21 @@
 {
   "app": "com.blutrixx.smsmessengerapp",
-  "versionCode": 89,
-  "versionName": "0.3.13",
+  "versionCode": 96,
+  "versionName": "0.3.14",
   "minimumCode": 1,
-  "apk": "https://github.com/joelnjoshkibona/sms-messenger-download/releases/download/v0.3.13/sms-messenger-0.3.13.apk",
-  "sha256": "0a84a83d0e0654a2ac81e8a4bda07ddf12b00ddf04904e347be40e3923bd8cd1",
-  "size": 36236752,
-  "date": "2026-12-23",
-  "notes": "All your contacts in Start chat and Send a contact",
+  "apk": "https://github.com/joelnjoshkibona/sms-messenger-download/releases/download/v0.3.14/sms-messenger-0.3.14.apk",
+  "sha256": "c40c31eea52cd62328b71908cadb0ac07ebd201746682ca05d2e06d72612cfb5",
+  "size": 36237896,
+  "date": "2026-12-26",
+  "notes": "Copy part of a text, and the back gesture no longer selects",
   "changes": [
     {
+      "type": "NEW",
+      "text": "Copy part of a text: press and hold a selected text to select words in it, or use Select text in its options"
+    },
+    {
       "type": "FIXED",
-      "text": "Start chat and Send a contact show all your contacts as you scroll, not only the first 30"
+      "text": "On phones with gesture navigation, swiping back from the edge no longer selects a conversation or a text"
     }
   ]
 }
